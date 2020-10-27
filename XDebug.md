@@ -1,6 +1,6 @@
 XDebug enbale you to place Breakpoints into your code, this enable you to found variables and values in runtime
 
-If you have `vtiger-dev` image and run the `debug` command, you are ready to use XDebug with PhpStorm. 
+If you have `javanile/vtiger-dev` image and run the `debug` command, you are ready to use XDebug with PhpStorm. 
 
 **STEP #1:** Add breakpoints where you need to debug using click on corresponding code.
 
