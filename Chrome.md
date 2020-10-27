@@ -1,6 +1,6 @@
 To work with PhpStorm and  XDebug you require to install a Chrome extension for enabling all environment
 
-Follo this link to install the extension: 
+Follow this link to install the extension: 
 
 - [Install the **Xdebug helper**](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc)
 
