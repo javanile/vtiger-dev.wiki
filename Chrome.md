@@ -4,9 +4,9 @@ Follow this link to install the extension:
 
 - [Install the **Xdebug helper**](https://chrome.google.com/webstore/detail/xdebug-helper/eadndfjplgieldjbigjakmdgkmoaaaoc)
 
-After install visit this page
+After install visit this page (copy and page in the url)
 
-- [chrome-extension://eadndfjplgieldjbigjakmdgkmoaaaoc/options.html](chrome-extension://eadndfjplgieldjbigjakmdgkmoaaaoc/options.html)
+- chrome-extension://eadndfjplgieldjbigjakmdgkmoaaaoc/options.html
 
 And check if PHPSTORM is selected as IDE
 
