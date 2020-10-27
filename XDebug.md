@@ -10,13 +10,17 @@ If you have `javanile/vtiger-dev` image and run the `debug` command, you are rea
 
 ![PhpStorm Start Listening for Debug](images/phpstorm-start-listening-debug.png)
 
-**STEP #3:** Check if PhpStorm is ready to listen for debug information
+**STEP #3:** Check if Chrome is ready to send debug information
 
 ![PhpStorm Start Listening for Debug](images/chrome-extension-debug.png)
 
 **STEP #4:** Now, you should load the page where you must execute the breakpoints, 
-which has been mentioned in Step 6 in PhpStorm. After some time, the PhpStorm will show the variable values which you must select as the breakpoint. 
+which has been mentioned above in PhpStorm. After some time, the PhpStorm will show the variable values which you must select as the breakpoint. 
 Then, press F7 to bring up the flow on how the final output should be displayed.
+
+**STEP #5:** Set the right file mapping in general we have that `/var/www/html/` is mapped to `debug/` look the image below
+
+![PhpStorm Start Listening for Debug](images/phpstorm-debug-mapping.png)
 
 ## Conclusion
 
